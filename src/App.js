@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Expense from "./component/Expenses/Expense";
 import NewExpense from "./component/NewExpense/NewExpense";
+import KYCOnboarding from "./component/KYCOnboarding";
 
 const Damn = [
   {
@@ -26,12 +27,24 @@ const Damn = [
 
 function App() {
   const [expenses, setExpenses] = useState(Damn);
+  const [isVerified, setIsVerified] = useState(
+    localStorage.getItem("deepidv_status") === "VERIFIED"
+  );
 
   const addExpenseHandler = expense => {
     setExpenses(prevExpenses => {
       return [expense, ...prevExpenses];
     });
   };
+
+  const verificationHandler = () => {
+    setIsVerified(true);
+  };
+
+  if (!isVerified) {
+    return <KYCOnboarding onVerified={verificationHandler} />;
+  }
+
   return (
     <div>
       <NewExpense onAddExpense={addExpenseHandler} />
