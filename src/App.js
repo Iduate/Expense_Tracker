@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Expense from "./component/Expenses/Expense";
 import NewExpense from "./component/NewExpense/NewExpense";
+import KYCOnboarding from "./component/KYC/KYCOnboarding";
 
 const Damn = [
   {
@@ -26,16 +27,29 @@ const Damn = [
 
 function App() {
   const [expenses, setExpenses] = useState(Damn);
+  const [isKycVerified, setIsKycVerified] = useState(
+    localStorage.getItem("kyc_status") === "verified"
+  );
 
   const addExpenseHandler = expense => {
     setExpenses(prevExpenses => {
       return [expense, ...prevExpenses];
     });
   };
+
+  const verifyKycHandler = () => {
+    setIsKycVerified(true);
+  };
+
   return (
     <div>
-      <NewExpense onAddExpense={addExpenseHandler} />
-      <Expense items={expenses} />
+      {!isKycVerified && <KYCOnboarding onVerified={verifyKycHandler} />}
+      {isKycVerified && (
+        <>
+          <NewExpense onAddExpense={addExpenseHandler} />
+          <Expense items={expenses} />
+        </>
+      )}
     </div>
   );
 }
