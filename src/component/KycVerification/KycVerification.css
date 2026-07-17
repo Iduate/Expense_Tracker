@@ -1,0 +1,110 @@
+.kyc-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #3f3f3f;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.kyc-container h2 {
+  margin-top: 0;
+  color: #a892ee;
+}
+
+.kyc-container p {
+  color: #e2e2e2;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.kyc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: stretch;
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.kyc-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.kyc-form-group label {
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: #a892ee;
+}
+
+.kyc-form-group input {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.kyc-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.kyc-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background-color: #40005d;
+  color: white;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.kyc-btn:hover {
+  background-color: #510674;
+}
+
+.kyc-btn:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+.kyc-status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 1rem;
+}
+
+.kyc-status-badge.pending {
+  background-color: #f0a500;
+  color: black;
+}
+
+.kyc-status-badge.verified {
+  background-color: #4caf50;
+  color: white;
+}
+
+.kyc-status-badge.rejected {
+  background-color: #f44336;
+  color: white;
+}
+
+.kyc-error {
+  color: #ff6b6b;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
