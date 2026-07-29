@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Expense from "./component/Expenses/Expense";
 import NewExpense from "./component/NewExpense/NewExpense";
+import KycVerification from "./component/KYC/KycVerification";
 
 const Damn = [
   {
@@ -34,6 +35,7 @@ function App() {
   };
   return (
     <div>
+      <KycVerification />
       <NewExpense onAddExpense={addExpenseHandler} />
       <Expense items={expenses} />
     </div>

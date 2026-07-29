@@ -1,0 +1,112 @@
+.kyc-verification {
+  padding: 1rem;
+  background-color: #313131;
+  margin: 2rem auto;
+  width: 50rem;
+  max-width: 95%;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+}
+
+.kyc-verification h2 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.kyc-verification__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.kyc-verification__control {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 13rem;
+}
+
+.kyc-verification__control label {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.kyc-verification__control input {
+  font: inherit;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.kyc-verification__actions {
+  text-align: right;
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.kyc-verification button {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #40005d;
+  background-color: #40005d;
+  color: white;
+  border-radius: 12px;
+  margin-right: 0.5rem;
+}
+
+.kyc-verification button:hover,
+.kyc-verification button:active {
+  background-color: #510674;
+  border-color: #510674;
+}
+
+.kyc-verification__status {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #4b4b4b;
+}
+
+.kyc-verification__status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-weight: bold;
+  margin-left: 0.5rem;
+}
+
+.kyc-verification__status-badge.pending {
+  background-color: #f0a500;
+  color: #1a1a1a;
+}
+
+.kyc-verification__status-badge.verified {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.kyc-verification__status-badge.rejected {
+  background-color: #c62828;
+  color: white;
+}
+
+.kyc-verification__error {
+  color: #ff6b6b;
+  margin-top: 0.5rem;
+}
+
+.kyc-verification__link {
+  margin-top: 0.5rem;
+}
+
+.kyc-verification__link a {
+  color: #9d80fe;
+  text-decoration: underline;
+}
