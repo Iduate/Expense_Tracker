@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Expense from "./component/Expenses/Expense";
 import NewExpense from "./component/NewExpense/NewExpense";
+import Checkout from "./component/Checkout/Checkout";
 
 const Damn = [
   {
@@ -26,15 +27,39 @@ const Damn = [
 
 function App() {
   const [expenses, setExpenses] = useState(Damn);
+  const [showCheckout, setShowCheckout] = useState(false);
 
   const addExpenseHandler = expense => {
     setExpenses(prevExpenses => {
       return [expense, ...prevExpenses];
     });
   };
+
+  const toggleCheckoutHandler = () => {
+    setShowCheckout((prev) => !prev);
+  };
+
   return (
     <div>
       <NewExpense onAddExpense={addExpenseHandler} />
+      <div style={{ textAlign: "center", margin: "1rem" }}>
+        <button
+          style={{
+            font: "inherit",
+            cursor: "pointer",
+            padding: "0.75rem 1.5rem",
+            border: "1px solid #40005d",
+            backgroundColor: "#40005d",
+            color: "white",
+            borderRadius: "12px",
+            fontWeight: "bold",
+          }}
+          onClick={toggleCheckoutHandler}
+        >
+          {showCheckout ? "close checkout" : "proceed to checkout"}
+        </button>
+      </div>
+      {showCheckout && <Checkout />}
       <Expense items={expenses} />
     </div>
   );

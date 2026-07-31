@@ -1,8 +1,11 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders expense tracker and toggles deepidv checkout section', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  const checkoutButton = screen.getByText(/proceed to checkout/i);
+  expect(checkoutButton).toBeInTheDocument();
+
+  fireEvent.click(checkoutButton);
+  expect(screen.getByText(/checkout with deepidv identity verification/i)).toBeInTheDocument();
 });
