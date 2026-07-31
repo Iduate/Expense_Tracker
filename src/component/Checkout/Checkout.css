@@ -1,0 +1,124 @@
+.checkout-container {
+  background-color: #a892ee;
+  padding: 1rem;
+  margin: 2rem auto;
+  width: 50rem;
+  max-width: 95%;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
+}
+
+.checkout-container h2 {
+  color: #3a3a3a;
+  margin-bottom: 1rem;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.checkout-control {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0.5rem 1rem;
+}
+
+.checkout-control label {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #2a2a2a;
+}
+
+.checkout-control input {
+  font: inherit;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.verification-section {
+  background-color: #40005d;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.verification-label {
+  font-weight: bold;
+  margin: 0;
+}
+
+.status-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.status-idle {
+  background-color: #f0a500;
+  color: #333;
+}
+
+.status-verifying {
+  background-color: #3498db;
+  color: #fff;
+}
+
+.status-verified {
+  background-color: #2ecc71;
+  color: #fff;
+}
+
+.status-failed {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.verify-btn,
+.checkout-btn {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #40005d;
+  background-color: #40005d;
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.verify-btn:hover,
+.checkout-btn:hover {
+  background-color: #510674;
+  border-color: #510674;
+}
+
+.checkout-btn:disabled {
+  background-color: #ccc;
+  border-color: #ccc;
+  cursor: not-allowed;
+  color: #666;
+}
+
+.error-message {
+  color: #b00020;
+  font-weight: bold;
+}
+
+.checkout-success {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1rem;
+}
