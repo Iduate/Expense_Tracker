@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Expense from "./component/Expenses/Expense";
 import NewExpense from "./component/NewExpense/NewExpense";
+import Checkout from "./component/Checkout/Checkout";
 
 const Damn = [
   {
@@ -36,6 +37,7 @@ function App() {
     <div>
       <NewExpense onAddExpense={addExpenseHandler} />
       <Expense items={expenses} />
+      <Checkout items={expenses} />
     </div>
   );
 }
