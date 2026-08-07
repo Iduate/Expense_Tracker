@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Expense from "./component/Expenses/Expense";
 import NewExpense from "./component/NewExpense/NewExpense";
+import KYCVerification from "./component/KYC/KYCVerification";
 
 const Damn = [
   {
@@ -26,15 +27,22 @@ const Damn = [
 
 function App() {
   const [expenses, setExpenses] = useState(Damn);
+  const [kycStatus, setKycStatus] = useState("UNVERIFIED");
 
   const addExpenseHandler = expense => {
     setExpenses(prevExpenses => {
       return [expense, ...prevExpenses];
     });
   };
+
+  const kycStatusChangeHandler = (status) => {
+    setKycStatus(status);
+  };
+
   return (
     <div>
-      <NewExpense onAddExpense={addExpenseHandler} />
+      <KYCVerification onStatusChange={kycStatusChangeHandler} />
+      <NewExpense onAddExpense={addExpenseHandler} kycStatus={kycStatus} />
       <Expense items={expenses} />
     </div>
   );
