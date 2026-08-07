@@ -3,7 +3,8 @@ import ExpenseForm from "./ExpenseForm";
 import "./NewExpense.css";
 
 const NewExpense = (props) => {
-    const [isEditing, setIsEditing] = useState(false)
+  const [isEditing, setIsEditing] = useState(false);
+
   const saveExpenseDataHandler = (enteredExpenseData) => {
     const expenseData = {
       ...enteredExpenseData,
@@ -26,12 +27,12 @@ const NewExpense = (props) => {
       {!isEditing && (
         <button onClick={startEditingHandler}>Add New Expense</button>
       )}
-      {isEditing && ( 
+      {isEditing && (
         <ExpenseForm
-         onSaveExpenseData={saveExpenseDataHandler}
-         onCancel = {stopEditingHandler}
-          />
-        )}
+          onSaveExpenseData={saveExpenseDataHandler}
+          onCancel={stopEditingHandler}
+        />
+      )}
     </div>
   );
 };

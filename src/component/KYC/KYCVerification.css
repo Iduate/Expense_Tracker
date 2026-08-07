@@ -1,0 +1,155 @@
+.kyc-container {
+  padding: 1rem;
+  background-color: #a892ee;
+  margin: 2rem auto;
+  width: 50rem;
+  max-width: 95%;
+}
+
+.kyc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #725bb7;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.kyc-header h2 {
+  color: #313131;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.kyc-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.kyc-badge--unverified {
+  background-color: #e0e0e0;
+  color: #555;
+}
+
+.kyc-badge--pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.kyc-badge--verified {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.kyc-badge--rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.kyc-badge--expired {
+  background-color: #e2e3e5;
+  color: #383d41;
+}
+
+.kyc-description {
+  color: #2a2a2a;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.kyc-error {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.kyc-error h4 {
+  margin: 0 0 0.25rem 0;
+}
+
+.kyc-error p {
+  margin: 0 0 0.25rem 0;
+}
+
+.kyc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.kyc-control {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 12rem;
+}
+
+.kyc-control label {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #2a2a2a;
+}
+
+.kyc-control input {
+  font: inherit;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 100%;
+}
+
+.kyc-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.kyc-actions button,
+.kyc-button-link {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #40005d;
+  background-color: #40005d;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.kyc-actions button:hover,
+.kyc-button-link:hover {
+  background-color: #510674;
+  border-color: #510674;
+}
+
+.kyc-button-secondary {
+  background-color: #6c757d !important;
+  border-color: #6c757d !important;
+}
+
+.kyc-pending-box,
+.kyc-verified-box,
+.kyc-rejected-box,
+.kyc-expired-box {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.kyc-link-box {
+  margin: 1rem 0;
+}
+
+.kyc-next-step {
+  color: #721c24;
+  margin-bottom: 1rem;
+}
