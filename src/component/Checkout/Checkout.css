@@ -1,0 +1,131 @@
+.checkout-card {
+  background-color: #1f1f1f;
+  border-radius: 12px;
+  padding: 24px;
+  color: #f5f5f5;
+  margin: 20px auto;
+  max-width: 800px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.checkout-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333333;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.checkout-header h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #ffffff;
+}
+
+.verification-status-pill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.verification-status-pill.unverified {
+  background-color: #f57c00;
+  color: #ffffff;
+}
+
+.verification-status-pill.verified {
+  background-color: #388e3c;
+  color: #ffffff;
+}
+
+.verification-status-pill.rejected {
+  background-color: #d32f2f;
+  color: #ffffff;
+}
+
+.checkout-summary {
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.checkout-summary h4 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #dddddd;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #3d3d3d;
+}
+
+.summary-row.total {
+  border-bottom: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #ffffff;
+  padding-top: 12px;
+}
+
+.checkout-gate-banner {
+  background-color: #3e2723;
+  border: 1px solid #d84315;
+  color: #ffab91;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.checkout-gate-banner.verified {
+  background-color: #1b5e20;
+  border-color: #2e7d32;
+  color: #a5d6a7;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #2e7d32;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 12px;
+}
+
+.checkout-btn:hover:not(:disabled) {
+  background-color: #388e3c;
+}
+
+.checkout-btn:disabled {
+  background-color: #424242;
+  color: #888888;
+  cursor: not-allowed;
+  border: 1px solid #555555;
+}
+
+.order-success-box {
+  background-color: #1b5e20;
+  border: 1px solid #4caf50;
+  color: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.order-success-box h3 {
+  margin-top: 0;
+}
